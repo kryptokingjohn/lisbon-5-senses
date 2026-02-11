@@ -1,0 +1,11 @@
+[project]
+name = "lisbon-5-senses-content-strategist"
+version = "0.1.0"
+description = "Multi-agent content strategist for Lisbon 5 Senses"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.39.0",
+]
+
+[project.scripts]
+content-strategist = "agents.cli:main"
